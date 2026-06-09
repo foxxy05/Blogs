@@ -7,11 +7,13 @@ Tags: [[Blogs]]
 ---
 # First Draft 
 ## THE ANGLE 
-*One sentence — what's the story, not the topic.* 
+The design and development process of a robot for a national level competitive robotics competition. The wrongs, the rights and what we ended up making!
 
 
 ## THE HOOK 
-*First 2-3 lines of the actual post. Write these before anything else.* 
+How's the idea of working on two robots for over a year, designing, prototyping and developing them over 3 different stages of the competition just for a 2-3 minute match which can make make or break the whole year's progress? 
+Oh, did I mention that I the theme changes every single year based on the hosting country and so does whether the bots are autonomous or not?
+Welcome to ROBOCON!
 
 
 ## OUTLINE 
@@ -23,12 +25,6 @@ Tags: [[Blogs]]
 ## REFERENCES 
 
 ## DRAFT *(write here)*
-
-The design and development process of a robot for a national level competitive robotics competition. The wrongs, the rights and what we ended up making!
-
-How's the idea of working on two robots for over a year, designing, prototyping and developing them over 3 different stages of the competition just for a 2-3 minute match which can make make or break the whole year's progress? 
-Oh, did I mention that I the theme changes every single year based on the hosting country and so does whether the bots are autonomous or not?
-Welcome to ROBOCON!
 
 ### The Theme
 Alright then, lets start from the start, The Theme. So this year the hosting country is Hong Kong, who ended their campaign with a loss in finals after Japan scored a winning move in the last 15 seconds of the match! Maybe as a revenge or genuinely enough, the theme this year is teeny bit difficult. 
